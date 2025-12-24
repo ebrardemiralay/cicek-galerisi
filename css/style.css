@@ -1,0 +1,119 @@
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #d9d6cf;
+  color: #2b2b2b;
+}
+
+/* NAVBAR */
+.custom-nav {
+  background-color: #cfc8bb;
+  padding: 20px o;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 65vh;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.3);
+  color: #fff;
+}
+
+.hero-overlay h1 {
+  font-style: italic;
+  font-size: 3rem;
+}
+
+.hero-overlay p {
+  font-style: italic;
+  opacity: 0.85;
+}
+
+/* INTRO */
+.intro {
+  padding: 80px 0;
+}
+
+/* GALLERY */
+.card-custom {
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card-custom img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card-text {
+  font-style: italic;
+  margin-top: 12px;
+}
+
+/* FEATURE */
+.feature {
+  padding: 100px 0;
+}
+
+.feature-img {
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+  max-height: 520px;
+  overflow: hidden;
+}
+
+/* SMALL FLOWERS */
+.small-flowers {
+  background-color: #f6f4f1;
+}
+
+.flower-square {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* FOOTER */
+.site-footer {
+  background-color:#cfc8bb ;
+  padding: 60px 0;
+  font-size: 0.9rem;
+}
+
+.site-footer h5 {
+  font-style: italic;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  text-decoration: none;
+  color: #2b2b2b;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  opacity: 0.7;
+}
